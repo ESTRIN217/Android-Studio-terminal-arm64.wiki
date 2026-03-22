@@ -1,3 +1,4 @@
+# Por si no utilizaste el script automatizado
 ## Cambiar el jbr por jdk
 Android Studio viene con una versión de Java para x86_64 que no funcionará. Debemos vincular el JDK de tu sistema Linux en Termux.
 
