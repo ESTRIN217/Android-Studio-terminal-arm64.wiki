@@ -26,3 +26,12 @@ tar -xzvf ideaIC-*-aarch64.tar.gz
 ```
 
 ### 💉 3. Aplicación del parche ARM64
+Android Studio no incluye por defecto binarios nativos para ARM64 en Linux. Vamos a mover los de IntelliJ (que sí los tiene) hacia la carpeta de Android Studio.
+
+Acción: Reemplaza el contenido de las siguientes carpetas en android-studio/lib/ con las carpetas correspondientes de idea/lib/:
+
+android-studio/lib/jna/ ⬅️ (Reemplazar con) ⬅️ idea/lib/jna/
+
+android-studio/lib/native/ ⬅️ (Reemplazar con) ⬅️ idea/lib/native/
+
+android-studio/lib/pty4j/ ⬅️ (Reemplazar con) ⬅️ idea/lib/pty4j/
