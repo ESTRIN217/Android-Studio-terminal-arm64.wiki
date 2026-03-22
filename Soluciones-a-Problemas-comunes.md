@@ -1,0 +1,1 @@
+# [Problemas comunes](https://github.com/ESTRIN217/Android-Studio-in-termux/blob/main/Problemas%20comunes.md)
