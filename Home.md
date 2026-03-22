@@ -15,4 +15,14 @@ Necesitaremos ambos paquetes para realizar un "híbrido" funcional:
 
 ### 📂 2. Preparación del sistema
 
+Puedes usar un gestor gráfico o la terminal dentro de tu entorno Linux:
+
+```bash
+# Extraer Android Studio
+tar -xzvf android-studio-*-linux.tar.gz
+
+# Extraer IntelliJ IDEA
+tar -xzvf ideaIC-*-aarch64.tar.gz
+```
+
 ### 💉 3. Aplicación del parche ARM64
