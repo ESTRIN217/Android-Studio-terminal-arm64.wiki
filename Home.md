@@ -35,3 +35,5 @@ android-studio/lib/jna/ ⬅️ (Reemplazar con) ⬅️ idea/lib/jna/
 android-studio/lib/native/ ⬅️ (Reemplazar con) ⬅️ idea/lib/native/
 
 android-studio/lib/pty4j/ ⬅️ (Reemplazar con) ⬅️ idea/lib/pty4j/
+
+android-studio/lib/skiko-awt-runtime-all/ ⬅️ (Reemplazar con) ⬅️ idea/lib/skiko-awt-runtime-all/
