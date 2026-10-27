@@ -1,6 +1,9 @@
 # Capturas de pantalla
-![texto](https://github.com/ESTRIN217/Android-Studio-in-termux/blob/main/Screenshot_20260322-125056.png)
 
-![texto](https://github.com/ESTRIN217/Android-Studio-in-termux/blob/main/Screenshot_20260322-125129.png)
+> Capturas de la verificación original (octubre de 2026, con el guest Debian de la app Terminal).
 
-![Texto Alternativo](https://github.com/ESTRIN217/Android-Studio-in-termux/blob/main/Screenshot_20260322-125216.png)`.
+![Splash de Android Studio](https://raw.githubusercontent.com/ESTRIN217/Android-Studio-terminal-arm64/main/assets/inicio.png)
+
+![IDE en uso](https://raw.githubusercontent.com/ESTRIN217/Android-Studio-terminal-arm64/main/assets/android-studio.png)
+
+![Pantalla del IDE](https://raw.githubusercontent.com/ESTRIN217/Android-Studio-terminal-arm64/main/assets/terminal.png)

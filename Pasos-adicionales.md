@@ -1,27 +1,36 @@
 # Por si no utilizaste el script automatizado
-## Cambiar el jbr por jdk
-Android Studio viene con una versión de Java para x86_64 que no funcionará. Debemos vincular el JDK de tu sistema Linux en Termux.
+## Cambiar el jbr por el JDK del guest
+Android Studio trae un JBR propio para x86_64 que no funcionará: hay que reemplazarlo por el JDK del guest Debian (el 25 ya viene instalado).
 
-Borra la carpeta interna:
+Borra la carpeta interna (o el enlace anterior):
 
 ```bash
 rm -rf ~/android-studio/jbr
 ```
+
 Instala un JDK compatible (si no lo tienes):
 
 ```bash
-sudo apt update && sudo apt install openjdk-21-jdk
+apt update && apt install openjdk-25-jdk
 ```
+
 Crea el enlace simbólico:
-Identifica la ruta de tu JDK (comúnmente en /usr/lib/jvm/) y ejecuta:
 
 ```bash
-ln -s /usr/lib/jvm/java-21-openjdk-arm64 ~/android-studio/jbr
+JDK_ARM64=$(ls -d /usr/lib/jvm/java-2*-openjdk-arm64 | sort -V | tail -n1)
+ln -s "$JDK_ARM64" ~/android-studio/jbr
 ```
+
+> [!NOTE]
+> La guía antigua indicaba `openjdk-21` porque Termux no ofrecía otro: con el JDK 25 del guest funciona (verificado).
+
 ## 🚀 Ejecución
-Para iniciar el entorno, entra a la carpeta bin de Android Studio y ejecuta el script de inicio:
+1. Abre la pestaña X11 de la app y pulsa *Iniciar el servidor X* (el display `DISPLAY=:0` ya viene exportado en la sesión Debian).
+2. En la sesión Debian:
 
 ```bash
 cd ~/android-studio/bin
 ./studio.sh
 ```
+
+La primera ejecución muestra el asistente de configuración y tarda varios minutos — es lo normal en un móvil.
